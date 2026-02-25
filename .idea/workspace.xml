@@ -1,7 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="1a0fcec9-1283-4dd6-8211-903ebe7c40e7" name="Changes" comment="init" />
+    <list default="true" id="1a0fcec9-1283-4dd6-8211-903ebe7c40e7" name="Changes" comment="init">
+      <change afterPath="$PROJECT_DIR$/www/yii-project/common/components/ImageMagick.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/www/yii-project/common/tests/unit/components/ImageMagickTest.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/www/yii-project/examples/image-processing-example.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/5774fa54-894c-4a4c-9b71-61543f5edc98.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/5774fa54-894c-4a4c-9b71-61543f5edc98.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/php81fpm/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/images/php81fpm/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/php.ini" beforeDir="false" afterPath="$PROJECT_DIR$/php.ini" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/.bash_history" beforeDir="false" afterPath="$PROJECT_DIR$/www/.bash_history" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/yii-project/backend/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/www/yii-project/backend/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/yii-project/common/config/main.php" beforeDir="false" afterPath="$PROJECT_DIR$/www/yii-project/common/config/main.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/yii-project/composer.json" beforeDir="false" afterPath="$PROJECT_DIR$/www/yii-project/composer.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/yii-project/frontend/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/www/yii-project/frontend/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/yii-project/frontend/controllers/SiteController.php" beforeDir="false" afterPath="$PROJECT_DIR$/www/yii-project/frontend/controllers/SiteController.php" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -19,12 +33,12 @@
     &quot;assignee&quot;: &quot;AndrewMInsk&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/AndrewMInsk/dockeryii2.git",
-    "accountId": "8a8fd4a3-6349-4cd0-b50e-8fc4b442daf6"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/AndrewMInsk/dockeryii2.git&quot;,
+    &quot;accountId&quot;: &quot;8a8fd4a3-6349-4cd0-b50e-8fc4b442daf6&quot;
   }
-}]]></component>
+}</component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="C:\xampp\php\php.exe" />
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7
@@ -34,22 +48,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "mysql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="\\wsl.localhost\Ubuntu\home\andrew\projects\yii2" />
@@ -72,7 +86,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1772034074135</updated>
-      <workItem from="1772034075161" duration="7154000" />
+      <workItem from="1772034075161" duration="9050000" />
     </task>
     <task id="LOCAL-00001" summary="init">
       <option name="closed" value="true" />
@@ -82,7 +96,15 @@
       <option name="project" value="LOCAL" />
       <updated>1772040468953</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="init">
+      <option name="closed" value="true" />
+      <created>1772047777174</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1772047777174</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

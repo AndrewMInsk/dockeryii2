@@ -935,7 +935,7 @@ yii|schema||yii||UPDATE|G</Grants>
       <AutoIntrospectionLevel>3</AutoIntrospectionLevel>
       <Current>1</Current>
       <LastIntrospectionLevel>3</LastIntrospectionLevel>
-      <LastIntrospectionLocalTimestamp>2026-02-25.17:26:13</LastIntrospectionLocalTimestamp>
+      <LastIntrospectionLocalTimestamp>2026-02-25.19:31:38</LastIntrospectionLocalTimestamp>
       <CollationName>utf8mb4_0900_ai_ci</CollationName>
     </schema>
     <user id="291" parent="1" name="yii"/>

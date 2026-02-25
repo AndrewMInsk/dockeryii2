@@ -17,5 +17,12 @@ return [
             'password' => 'yii',
             'charset' => 'utf8',
         ],
+        'imageMagick' => [
+            'class' => 'common\components\ImageMagick',
+            'tempDir' => '@runtime/temp',
+            'maxQuality' => 95,
+            'maxColors' => 256,
+            'defaultFormat' => 'jpeg',
+        ],
     ],
 ];
