@@ -1,7 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="1a0fcec9-1283-4dd6-8211-903ebe7c40e7" name="Changes" comment="init" />
+    <list default="true" id="1a0fcec9-1283-4dd6-8211-903ebe7c40e7" name="Changes" comment="init">
+      <change afterPath="$PROJECT_DIR$/www/yii-project/frontend/views/site/abouttest.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/yii-project/frontend/config/main.php" beforeDir="false" afterPath="$PROJECT_DIR$/www/yii-project/frontend/config/main.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/yii-project/frontend/controllers/SiteController.php" beforeDir="false" afterPath="$PROJECT_DIR$/www/yii-project/frontend/controllers/SiteController.php" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -41,6 +46,7 @@
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;//wsl.localhost/Ubuntu/home/andrew/projects/yii2/www/yii-project/frontend/views/site&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
@@ -51,6 +57,9 @@
   }
 }</component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="\\wsl.localhost\Ubuntu\home\andrew\projects\yii2\www\yii-project\frontend\views\site" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="\\wsl.localhost\Ubuntu\home\andrew\projects\yii2" />
       <recent name="\\wsl.localhost\Ubuntu\home\andrew\projects\yii2\app" />
@@ -72,7 +81,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1772034074135</updated>
-      <workItem from="1772034075161" duration="9127000" />
+      <workItem from="1772034075161" duration="9962000" />
     </task>
     <task id="LOCAL-00001" summary="init">
       <option name="closed" value="true" />
@@ -98,7 +107,15 @@
       <option name="project" value="LOCAL" />
       <updated>1772049569130</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="init">
+      <option name="closed" value="true" />
+      <created>1772049756530</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1772049756530</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

@@ -143,11 +143,14 @@ class SiteController extends Controller
      */
     public function actionAbout()
     {
-        phpinfo();
-        dd(1);
+
         return $this->render('about');
     }
+    public function actionTest()
+    {
 
+        return $this->render('abouttest');
+    }
     /**
      * Signs user up.
      *
