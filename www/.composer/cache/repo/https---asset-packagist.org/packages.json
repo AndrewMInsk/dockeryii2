@@ -1,0 +1,1 @@
+{"providers-url":"\/p\/%package%\/%hash%.json","provider-includes":{"p\/provider-latest\/%hash%.json":{"sha256":"23a46cde363ba88a28d7b9e71a1752eb2ec70717a5c9f8c8b043ec10050df15c"}},"available-package-patterns":["bower-asset\/*","npm-asset\/*"],"last-modified":"Wed, 25 Feb 2026 16:38:42 GMT"}
