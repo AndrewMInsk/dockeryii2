@@ -2,10 +2,21 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="1a0fcec9-1283-4dd6-8211-903ebe7c40e7" name="Changes" comment="init">
-      <change afterPath="$PROJECT_DIR$/www/yii-project/frontend/views/site/abouttest.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/www/yii-project/frontend/tests/unit/MyTestClass.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/www/yii-project/frontend/config/main.php" beforeDir="false" afterPath="$PROJECT_DIR$/www/yii-project/frontend/config/main.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/www/yii-project/frontend/controllers/SiteController.php" beforeDir="false" afterPath="$PROJECT_DIR$/www/yii-project/frontend/controllers/SiteController.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/.composer/cache/repo/https---asset-packagist.org/p-provider-latest-.json" beforeDir="false" afterPath="$PROJECT_DIR$/www/.composer/cache/repo/https---asset-packagist.org/p-provider-latest-.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/.composer/cache/repo/https---asset-packagist.org/packages.json" beforeDir="false" afterPath="$PROJECT_DIR$/www/.composer/cache/repo/https---asset-packagist.org/packages.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~console.json" beforeDir="false" afterPath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~console.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~css-selector.json" beforeDir="false" afterPath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~css-selector.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~dom-crawler.json" beforeDir="false" afterPath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~dom-crawler.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~finder.json" beforeDir="false" afterPath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~finder.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~mailer.json" beforeDir="false" afterPath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~mailer.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~mime.json" beforeDir="false" afterPath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~mime.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~string.json" beforeDir="false" afterPath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~string.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~var-dumper.json" beforeDir="false" afterPath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~var-dumper.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~yaml.json" beforeDir="false" afterPath="$PROJECT_DIR$/www/.composer/cache/repo/https---repo.packagist.org/provider-symfony~yaml.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/yii-project/composer.json" beforeDir="false" afterPath="$PROJECT_DIR$/www/yii-project/composer.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/www/yii-project/composer.lock" beforeDir="false" afterPath="$PROJECT_DIR$/www/yii-project/composer.lock" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -81,7 +92,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1772034074135</updated>
-      <workItem from="1772034075161" duration="9962000" />
+      <workItem from="1772034075161" duration="17120000" />
     </task>
     <task id="LOCAL-00001" summary="init">
       <option name="closed" value="true" />
@@ -115,7 +126,15 @@
       <option name="project" value="LOCAL" />
       <updated>1772049756530</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="init">
+      <option name="closed" value="true" />
+      <created>1772050489945</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1772050489945</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
